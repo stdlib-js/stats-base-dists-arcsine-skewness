@@ -2,6 +2,40 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-22)
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`32ecfa2`](https://github.com/stdlib-js/stdlib/commit/32ecfa2abb3b06e77d1c672edcd8d9dde1038064) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/skewness` [(#17737)](https://github.com/stdlib-js/stdlib/pull/17737) _(by Debojit Dey)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Debojit Dey
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.3.1">
 
 ## 0.3.1 (2026-02-05)
